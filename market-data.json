@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:20:29.413506+00:00",
+  "generated_at": "2026-12-06T05:51:34.935387+00:00",
   "values": {
     "sensex": {
       "value": {
@@ -17,7 +17,7 @@
         "usd_per_myr": null
       },
       "source": "XE MYR to INR displayed mid-market quote",
-      "asof": "2026-12-06T01:20:30.122346+00:00",
+      "asof": "2026-12-06T05:51:35.677540+00:00",
       "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
     },
     "gold_my": {
