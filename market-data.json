@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-10T01:10:47.955262+00:00",
+  "generated_at": "2026-12-10T19:36:12.750133+00:00",
   "values": {
     "sensex": {
       "value": {
-        "price": 84512.45,
-        "change": 105.51,
-        "pct": 0.13
+        "price": 83839.77,
+        "change": -672.68,
+        "pct": -0.8
       },
       "source": "BSE India official Sensex quote",
-      "asof": "2026-12-09T16:00:00+05:30",
+      "asof": "2026-12-10T16:00:00+05:30",
       "url": "https://www.bseindia.com/"
     },
     "fx": {
       "value": {
-        "inr": 22.3786,
+        "inr": 22.368,
         "usd_per_myr": null
       },
       "source": "XE MYR to INR displayed mid-market quote",
-      "asof": "2026-12-10T01:10:49.101587+00:00",
+      "asof": "2026-12-10T19:36:13.393718+00:00",
       "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
     },
     "gold_my": {
       "value": {
-        "k24": 513.0,
-        "k22": 480.0,
-        "k18": 392.7
+        "k24": 515.0,
+        "k22": 482.0,
+        "k18": 394.4
       },
       "source": "Goodreturns Malaysia indicative gold rates",
-      "asof": "2026-12-10",
+      "asof": "2026-12-11",
       "url": "https://www.goodreturns.in/gold-rates/malaysia.html"
     },
     "gold_in": {
       "value": {
-        "k24": 13101.0,
-        "k22": 12009.0
+        "k24": 13118.0,
+        "k22": 12025.0
       },
       "source": "Goodreturns Vijayawada indicative gold rates",
-      "asof": "2026-12-10",
+      "asof": "2026-12-11",
       "url": "https://www.goodreturns.in/gold-rates/vijayawada.html"
     },
     "silver_in": {
       "value": {
-        "gram": 169.9,
-        "kg": 169900.0
+        "gram": 175.0,
+        "kg": 175000.0
       },
       "source": "Goodreturns Vijayawada indicative silver rates",
-      "asof": "2026-12-10",
+      "asof": "2026-12-11",
       "url": "https://www.goodreturns.in/silver-rates/vijayawada.html"
     },
     "fuel": {
       "value": {
         "ron95_budi95": 1.99,
         "ron95": 3.42,
-        "ron97": 3.65,
-        "diesel": 4.42
+        "ron97": 3.75,
+        "diesel": 4.37
       },
       "source": "Malaysia government official fuel price schedule",
-      "asof": "2026-12-03",
+      "asof": "2026-12-10",
       "url": "https://data.gov.my/data-catalogue/fuelprice"
     }
   },
