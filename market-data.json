@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:31:57.998409+00:00",
+  "generated_at": "2026-12-12T08:52:53.563253+00:00",
   "values": {
     "sensex": {
       "value": {
@@ -13,18 +13,18 @@
     },
     "fx": {
       "value": {
-        "inr": 22.1481,
+        "inr": 22.1435,
         "usd_per_myr": null
       },
       "source": "XE MYR to INR displayed mid-market quote",
-      "asof": "2026-12-12T00:31:58.733946+00:00",
+      "asof": "2026-12-12T08:52:54.264882+00:00",
       "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
     },
     "gold_my": {
       "value": {
-        "k24": 504.0,
-        "k22": 472.0,
-        "k18": 386.2
+        "k24": 515.0,
+        "k22": 484.0,
+        "k18": 396.0
       },
       "source": "Goodreturns Malaysia indicative gold rates",
       "asof": "2026-12-12",
@@ -32,8 +32,8 @@
     },
     "gold_in": {
       "value": {
-        "k24": 12850.0,
-        "k22": 11779.0
+        "k24": 12938.0,
+        "k22": 11860.0
       },
       "source": "Goodreturns Vijayawada indicative gold rates",
       "asof": "2026-12-12",
@@ -41,8 +41,8 @@
     },
     "silver_in": {
       "value": {
-        "gram": 174.9,
-        "kg": 174900.0
+        "gram": 170.0,
+        "kg": 170000.0
       },
       "source": "Goodreturns Vijayawada indicative silver rates",
       "asof": "2026-12-12",
