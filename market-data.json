@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-14T04:48:32.723905+00:00",
+  "generated_at": "2026-12-14T09:44:14.959535+00:00",
   "values": {
     "sensex": {
       "value": {
-        "price": 84592.94,
-        "change": -12.25,
-        "pct": -0.01
+        "price": 84323.18,
+        "change": -282.01,
+        "pct": -0.33
       },
       "source": "BSE India official Sensex quote",
-      "asof": "2026-12-14T10:17:00+05:30",
+      "asof": "2026-12-14T15:13:00+05:30",
       "url": "https://www.bseindia.com/"
     },
     "fx": {
       "value": {
-        "inr": 22.0692,
+        "inr": 22.0816,
         "usd_per_myr": null
       },
       "source": "XE MYR to INR displayed mid-market quote",
-      "asof": "2026-12-14T04:48:33.299945+00:00",
+      "asof": "2026-12-14T09:44:15.679974+00:00",
       "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
     },
     "gold_my": {
