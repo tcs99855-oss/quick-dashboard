@@ -1,42 +1,51 @@
 {
-  "generated_at": "2026-12-19T23:38:47.287422+00:00",
+  "generated_at": "2026-12-22T01:20:43.277765+00:00",
   "values": {
     "sensex": {
       "value": {
-        "price": 83654.4,
-        "change": 67.85,
-        "pct": 0.08
+        "price": 83277.82,
+        "change": -376.58,
+        "pct": -0.45
       },
       "source": "BSE India official Sensex quote",
-      "asof": "2026-12-18T16:00:00+05:30",
+      "asof": "2026-12-21T16:00:00+05:30",
       "url": "https://www.bseindia.com/"
+    },
+    "fx": {
+      "value": {
+        "inr": 22.0971,
+        "usd_per_myr": null
+      },
+      "source": "XE MYR to INR displayed mid-market quote",
+      "asof": "2026-12-22T01:20:44.210603+00:00",
+      "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
     },
     "gold_my": {
       "value": {
         "k24": 507.0,
-        "k22": 476.0,
-        "k18": 389.5
+        "k22": 475.0,
+        "k18": 388.6
       },
       "source": "Goodreturns Malaysia indicative gold rates",
-      "asof": "2026-12-20",
+      "asof": "2026-12-22",
       "url": "https://www.goodreturns.in/gold-rates/malaysia.html"
     },
     "gold_in": {
       "value": {
-        "k24": 12748.0,
-        "k22": 11685.0
+        "k24": 12703.0,
+        "k22": 11644.0
       },
       "source": "Goodreturns Vijayawada indicative gold rates",
-      "asof": "2026-12-20",
+      "asof": "2026-12-22",
       "url": "https://www.goodreturns.in/gold-rates/vijayawada.html"
     },
     "silver_in": {
       "value": {
-        "gram": 165.0,
-        "kg": 165000.0
+        "gram": 164.9,
+        "kg": 164900.0
       },
       "source": "Goodreturns Vijayawada indicative silver rates",
-      "asof": "2026-12-20",
+      "asof": "2026-12-22",
       "url": "https://www.goodreturns.in/silver-rates/vijayawada.html"
     },
     "fuel": {
@@ -49,19 +58,7 @@
       "source": "Malaysia government official fuel price schedule",
       "asof": "2026-12-17",
       "url": "https://data.gov.my/data-catalogue/fuelprice"
-    },
-    "fx": {
-      "value": {
-        "inr": 22.0845,
-        "usd_per_myr": null
-      },
-      "source": "XE MYR to INR displayed mid-market quote",
-      "asof": "2026-12-18T20:46:28.930223+00:00",
-      "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR",
-      "stale": true
     }
   },
-  "errors": {
-    "fx": "403 Client Error: Forbidden for url: https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
-  }
+  "errors": {}
 }
