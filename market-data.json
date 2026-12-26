@@ -1,23 +1,13 @@
 {
-  "generated_at": "2026-12-26T04:03:17.036801+00:00",
+  "generated_at": "2026-12-26T04:04:09.378204+00:00",
   "values": {
-    "sensex": {
-      "value": {
-        "price": 82179.2,
-        "change": -786.13,
-        "pct": -0.95
-      },
-      "source": "BSE India official Sensex quote",
-      "asof": "2026-12-24T16:00:00+05:30",
-      "url": "https://www.bseindia.com/"
-    },
     "fx": {
       "value": {
         "inr": 22.3367,
         "usd_per_myr": null
       },
       "source": "XE MYR to INR displayed mid-market quote",
-      "asof": "2026-12-26T04:03:17.747988+00:00",
+      "asof": "2026-12-26T04:04:09.495583+00:00",
       "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
     },
     "gold_my": {
@@ -58,7 +48,20 @@
       "source": "Malaysia government official fuel price schedule",
       "asof": "2026-12-24",
       "url": "https://data.gov.my/data-catalogue/fuelprice"
+    },
+    "sensex": {
+      "value": {
+        "price": 82179.2,
+        "change": -786.13,
+        "pct": -0.95
+      },
+      "source": "BSE India official Sensex quote",
+      "asof": "2026-12-24T16:00:00+05:30",
+      "url": "https://www.bseindia.com/",
+      "stale": true
     }
   },
-  "errors": {}
+  "errors": {
+    "sensex": "403 Client Error: Forbidden for url: https://api.bseindia.com/RealTimeBseIndiaAPI/api/GetSensexData/w"
+  }
 }
