@@ -1,23 +1,13 @@
 {
-  "generated_at": "2027-01-02T02:11:28.297848+00:00",
+  "generated_at": "2027-01-02T13:03:53.953983+00:00",
   "values": {
-    "sensex": {
-      "value": {
-        "price": 82154.55,
-        "change": -94.64,
-        "pct": -0.12
-      },
-      "source": "BSE India official Sensex quote",
-      "asof": "2027-01-01T16:00:00+05:30",
-      "url": "https://www.bseindia.com/"
-    },
     "fx": {
       "value": {
-        "inr": 22.4636,
+        "inr": 22.3925,
         "usd_per_myr": null
       },
       "source": "XE MYR to INR displayed mid-market quote",
-      "asof": "2027-01-02T02:11:29.070764+00:00",
+      "asof": "2027-01-02T13:03:54.238684+00:00",
       "url": "https://www.xe.com/currencyconverter/convert/?Amount=1&From=MYR&To=INR"
     },
     "gold_my": {
@@ -32,8 +22,8 @@
     },
     "gold_in": {
       "value": {
-        "k24": 12583.0,
-        "k22": 11534.0
+        "k24": 12644.0,
+        "k22": 11590.0
       },
       "source": "Goodreturns Vijayawada indicative gold rates",
       "asof": "2027-01-02",
@@ -41,8 +31,8 @@
     },
     "silver_in": {
       "value": {
-        "gram": 159.9,
-        "kg": 159900.0
+        "gram": 160.0,
+        "kg": 160000.0
       },
       "source": "Goodreturns Vijayawada indicative silver rates",
       "asof": "2027-01-02",
@@ -58,7 +48,20 @@
       "source": "Malaysia government official fuel price schedule",
       "asof": "2026-12-31",
       "url": "https://data.gov.my/data-catalogue/fuelprice"
+    },
+    "sensex": {
+      "value": {
+        "price": 82154.55,
+        "change": -94.64,
+        "pct": -0.12
+      },
+      "source": "BSE India official Sensex quote",
+      "asof": "2027-01-01T16:00:00+05:30",
+      "url": "https://www.bseindia.com/",
+      "stale": true
     }
   },
-  "errors": {}
+  "errors": {
+    "sensex": "403 Client Error: Forbidden for url: https://api.bseindia.com/RealTimeBseIndiaAPI/api/GetSensexData/w"
+  }
 }
